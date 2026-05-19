@@ -1,0 +1,28 @@
+{
+  "name": "clipboard-history",
+  "version": "1.0.0",
+  "description": "Windows 历史粘贴板工具 — 自动记录复制内容（文字/图片），支持搜索、置顶、按时清理",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js"
+  },
+  "keywords": ["clipboard", "history", "windows"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.13"
+  }
+}
